@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteFit Gym | Transform Your Body</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay muted loop playsinline>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="overlay"></div>
+    </div>
+    
+    <nav id="navbar">
+        <div class="logo" onclick="scrollToTop()">
+            <a href="project.html" class="logo">
+                <img src="logo.jpeg.jpg" alt="EliteFit Logo">
+                <span class="logo-text">EliteFit</span>
+            </a>
+        </div>
+        <div class="nav-links" id="navLinks">
+            <a href="project.html">Home</a>
+            <a href="why us.html">Why Us</a>
+            <div class="dropdown" id="facilitiesDropdown">
+                <div class="dropdown-toggle">
+                    <a href="#facilities">Facilities <i class="fas fa-chevron-down"></i></a>
+                </div>
+                <div class="dropdown-content">
+                    <a href="gym equipment.html" class="dropdown-item"><i class="fas fa-dumbbell"></i> Gym Equipment</a>
+                    <a href="nutrition bar.html" class="dropdown-item"><i class="fas fa-utensils"></i> Nutrition Bar</a>
+                    <a href="classes.html" class="dropdown-item"><i class="fas fa-users"></i> Group Classes</a>
+                </div>
+            </div>
+            <a href="free trial.html">Free Trial</a>
+            <a href="contact.html">Contact</a>
+            <a href="about us.html">About Us</a>
+        </div>
+        <div class="cta-buttons">
+            <a href="free trial.html" class="cta-button secondary-btn">Free Trial</a>
+            <a href="plan.html" class="cta-button primary-btn">View Plans</a>
+        </div>
+        <div class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+    
+    <section class="hero" id="home">
+        <h1>Transform Your Body, Elevate Your Life</h1>
+        <p>Join EliteFit Gym and experience world-class training facilities with certified coaches who will help you achieve your fitness goals faster than you ever thought possible.</p>
+        <div class="hero-buttons">
+            <a href="free trial.html" class="cta-button primary-btn">Start Free Trial</a>
+            <a href="why us.html" class="cta-button secondary-btn">Why Choose Us</a>
+        </div>
+    </section>
+    
+    <section class="why-us" id="why-us">
+        <h2 class="section-title">Why Choose <span>EliteFit</span></h2>
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-trophy"></i></div>
+                <h3>Expert Trainers</h3>
+                <p>Our certified trainers have helped thousands of clients achieve their fitness goals with personalized workout plans.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+                <h3>Modern Equipment</h3>
+                <p>State-of-the-art fitness equipment from leading brands to ensure you have the best workout experience.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-calendar-alt"></i></div>
+                <h3>Varied Classes</h3>
+                <p>From yoga to HIIT, we offer 50+ group classes weekly to keep your workouts exciting and effective.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>Health First</h3>
+                <p>Our holistic approach focuses on your overall wellbeing, not just physical appearance.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-users"></i></div>
+                <h3>Supportive Community</h3>
+                <p>Join a community of like-minded individuals who will motivate and inspire you every step of the way.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-award"></i></div>
+                <h3>Proven Results</h3>
+                <p>With over 10,000 success stories, we have the track record to back our training methods.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="facilities" id="facilities">
+        <h2 class="section-title">Our <span>Facilities</span></h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1170&q=80" alt="Weight Training Area">
+                <div class="gallery-overlay">
+                    <h3>Weight Training</h3>
+                    <p>Premium equipment for all levels</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=1170&q=80" alt="Cardio Zone">
+                <div class="gallery-overlay">
+                    <h3>Cardio Zone</h3>
+                    <p>Cutting-edge machines with entertainment</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&w=1170&q=80" alt="Group Classes">
+                <div class="gallery-overlay">
+                    <h3>Group Classes</h3>
+                    <p>50+ classes weekly</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=1170&q=80" alt="Swimming Pool">
+                <div class="gallery-overlay">
+                    <h3>Swimming Pool</h3>
+                    <p>Olympic-sized with coaching</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=1170&q=80" alt="Spa & Sauna">
+                <div class="gallery-overlay">
+                    <h3>Spa & Sauna</h3>
+                    <p>Recovery facilities</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1170&q=80" alt="Nutrition Bar">
+                <div class="gallery-overlay">
+                    <h3>Nutrition Bar</h3>
+                    <p>Healthy post-workout meals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="trial" id="trial">
+        <div class="trial-container">
+            <h2>Ready to Transform Your Life?</h2>
+            <p>Try our gym for free for 7 days with full access to all facilities and classes. No obligation, no credit card required.</p>
+            <form class="trial-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Claim Free Trial</button>
+            </form>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <div class="footer-logo">
+                    <img src="logo.jpeg.jpg" alt="EliteFit Logo">
+                    <span class="footer-logo-text">EliteFit</span>
+                </div>
+                <p>EliteFit Gym is dedicated to helping you achieve your fitness goals through world-class facilities, expert trainers, and a supportive community.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                </div>
+
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="project.html">Home</a></li>
+                    <li><a href="why us.html">Why Choose Us</a></li>
+                    <li><a href="free trial.html">Free Trial</a></li>
+                    <li><a href="plan.html">Membership Plans</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                    <li><a href="privacy policy.html">Privacy Policy</a></li>
+                    <li><a href="terms and condition.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-text">12-sarkhej-Ahmedabad</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="contact-text">+91 9898989989</div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <div class="contact-text">Mon-Fri: 5AM - 11PM<br>Sat-Sun: 7AM - 9PM</div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 EliteFit Gym. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('active');
+        });
+
+        // Dropdown functionality for mobile and desktop
+        const dropdown = document.getElementById('facilitiesDropdown');
+        dropdown.addEventListener('click', function(e) {
+            if(window.innerWidth < 768) {
+                e.preventDefault();
+            }
+            this.classList.toggle('active');
+        });
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(e) {
+            if (!dropdown.contains(e.target)) {
+                dropdown.classList.remove('active');
+            }
+        });
+
+        // Scroll to top function for logo
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

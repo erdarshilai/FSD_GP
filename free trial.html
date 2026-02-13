@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteFit Gym - Free Trial</title>
+    <link rel="stylesheet" href="free trial.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">EliteFit</div>
+            <div class="subtitle">Transform Your Body, Elevate Your Life</div>
+            <div class="offer-badge">7-DAY FREE TRIAL</div>
+        </div>
+
+        <form id="trialForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required 
+                       placeholder="Enter 10-digit phone number"
+                       pattern="[0-9]{10}" 
+                       maxlength="10"
+                       oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+            </div>
+
+            <div class="form-group">
+                <label for="goal">Fitness Goal</label>
+                <select id="goal" name="goal" required>
+                    <option value="" disabled selected>Select your primary goal</option>
+                    <option value="weight-loss">Weight Loss</option>
+                    <option value="muscle-gain">Muscle Gain</option>
+                    <option value="strength-training">Strength Training</option>
+                    <option value="general-fitness">General Fitness</option>
+                    <option value="sports-performance">Sports Performance</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">Claim Free Trial</button>
+        </form>
+
+        <div class="benefits">
+            <h3>Your Free Trial Includes:</h3>
+            <ul>
+                <li>Full access to our premium facilities</li>
+                <li>1 personal training session</li>
+                <li>Nutrition consultation</li>
+                <li>Access to group classes</li>
+                <li>24/7 gym access</li>
+            </ul>
+        </div>
+
+        <div id="successMessage" class="success-message">
+            <div class="success-icon">✓</div>
+            <h3>Success! Your Free Trial is Booked</h3>
+            <p>We've sent the details to your email. Get ready to transform!</p>
+            <p>Our team will contact you shortly to schedule your first session.</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('trialForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const goal = document.getElementById('goal').value;
+            
+            // Validation Logic: Ensure exactly 10 digits
+            if (!name || !email || !phone || !goal) {
+                alert('Please fill in all fields');
+                return;
+            }
+
+            if (phone.length !== 10) {
+                alert('Phone number must be exactly 10 digits');
+                return;
+            }
+            
+            document.getElementById('trialForm').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        });
+    </script>
+</body>
+</html>

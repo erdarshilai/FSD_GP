@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteFit Gym - Premium Equipment</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="gym equipment.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>Elite<span>Fit</span></h1>
+            </div>
+            <div class="nav-links">
+                <a href="project.html">Home</a>
+                <a href="gym equipment.html" class="active">Equipment</a>
+                <a href="join now.html">Membership</a>
+                <a href="about us.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Premium Gym Equipment</h2>
+        <p>Experience the best workout with our state-of-the-art equipment from top brands worldwide. Designed for performance, built for results.</p>
+        <div>
+            <a href="join now.html" class="btn">Join Now</a>
+        </div>
+    </section>
+
+    <div class="section-title">
+        <h2>Our Equipment</h2>
+    </div>
+
+    <div class="equipment-categories">
+        <button class="category-btn active" data-category="all">All Equipment</button>
+        <button class="category-btn" data-category="strength">Strength Training</button>
+        <button class="category-btn" data-category="cardio">Cardio Machines</button>
+        <button class="category-btn" data-category="functional">Functional Training</button>
+        <button class="category-btn" data-category="recovery">Recovery</button>
+    </div>
+
+    <div class="equipment-grid">
+        <!-- Strength Training -->
+        <div class="equipment-card" data-category="strength">
+            <div class="equipment-img">
+                <img src="power rack.jpg" alt="Power Rack">
+            </div>
+            <div class="equipment-info">
+                <h3>Elite Power Rack</h3>
+                <p>The ultimate strength training station with multi-functional capabilities for squats, bench press, pull-ups, and more.</p>
+                <div class="equipment-specs">
+                    <span class="spec">Weight Capacity: 1000lbs</span>
+                    <span class="spec">Adjustable</span>
+                    <span class="spec">Safety Bars</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="equipment-card" data-category="strength">
+            <div class="equipment-img">
+                <img src="dumbells.webp" alt="Dumbbells">
+            </div>
+            <div class="equipment-info">
+                <h3>Pro Series Dumbbells</h3>
+                <p>Premium rubber hex dumbbells from 5lbs to 150lbs with ergonomic grips for maximum comfort and performance.</p>
+                <div class="equipment-specs">
+                    <span class="spec">5-150lbs</span>
+                    <span class="spec">Rubber Coated</span>
+                    <span class="spec">Hex Shape</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cardio Machines -->
+        <div class="equipment-card" data-category="cardio">
+            <div class="equipment-img">
+                <img src="treadmill.jpg" alt="Treadmill">
+            </div>
+            <div class="equipment-info">
+                <h3>Performance Treadmill</h3>
+                <p>Commercial-grade treadmill with interactive touchscreen, incline up to 15%, and heart rate monitoring.</p>
+                <div class="equipment-specs">
+                    <span class="spec">4.0 HP Motor</span>
+                    <span class="spec">0-15% Incline</span>
+                    <span class="spec">22" Touchscreen</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="equipment-card" data-category="cardio">
+            <div class="equipment-img">
+                <img src="Cross-Train Elliptical.jpg" alt="Elliptical">
+            </div>
+            <div class="equipment-info">
+                <h3>Cross-Train Elliptical</h3>
+                <p>Low-impact cardio machine with 20 levels of magnetic resistance and dual-action arms for full-body workout.</p>
+                <div class="equipment-specs">
+                    <span class="spec">20 Resistance Levels</span>
+                    <span class="spec">Heart Rate Monitor</span>
+                    <span class="spec">Stride: 20"</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Functional Training -->
+        <div class="equipment-card" data-category="functional">
+            <div class="equipment-img">
+                <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80" alt="Kettlebells">
+            </div>
+            <div class="equipment-info">
+                <h3>Competition Kettlebells</h3>
+                <p>Professional-grade competition kettlebells with uniform size and color-coded weights for easy identification.</p>
+                <div class="equipment-specs">
+                    <span class="spec">8-48kg</span>
+                    <span class="spec">Steel Construction</span>
+                    <span class="spec">Color Coded</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="equipment-card" data-category="functional">
+            <div class="equipment-img">
+                <img src="Battle Rope Station.webp" alt="Battle Ropes">
+            </div>
+            <div class="equipment-info">
+                <h3>Battle Rope Station</h3>
+                <p>Dual anchor battle rope system with 50ft heavy-duty ropes for high-intensity functional training.</p>
+                <div class="equipment-specs">
+                    <span class="spec">50ft Length</span>
+                    <span class="spec">2" Diameter</span>
+                    <span class="spec">Dual Anchor</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recovery -->
+        <div class="equipment-card" data-category="recovery">
+            <div class="equipment-img">
+                <img src="Pro Recovery Massage Gun.jpg" alt="Massage Gun">
+            </div>
+            <div class="equipment-info">
+                <h3>Pro Recovery Massage Gun</h3>
+                <p>Professional-grade percussion therapy device with 6 attachments and 5 speed settings for muscle recovery.</p>
+                <div class="equipment-specs">
+                    <span class="spec">3200 RPM</span>
+                    <span class="spec">6 Attachments</span>
+                    <span class="spec">5 Speed Levels</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="equipment-card" data-category="recovery">
+            <div class="equipment-img">
+                <img src="High-Density Foam Rollers.jpg" alt="Foam Roller">
+            </div>
+            <div class="equipment-info">
+                <h3>High-Density Foam Rollers</h3>
+                <p>Eco-friendly EPP foam rollers in various densities and textures for myofascial release and recovery.</p>
+                <div class="equipment-specs">
+                    <span class="spec">3 Densities</span>
+                    <span class="spec">Textured Surface</span>
+                    <span class="spec">Eco-Friendly</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="testimonials">
+        <div class="section-title">
+            <h2>What Our Members Say</h2>
+        </div>
+        <div class="testimonial-slider">
+            <div class="testimonial active">
+                <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Sarah J.">
+                <p>"The equipment at EliteFit is top-notch. I've been to many gyms, but the quality and variety here are unmatched. The power racks and free weights area is my favorite!"</p>
+                <h4>Sarah J.</h4>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+            <div class="testimonial">
+                <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Michael T.">
+                <p>"As a personal trainer, I appreciate the well-maintained equipment and the space to train clients. The functional training area has everything we need for diverse workouts."</p>
+                <h4>Michael T.</h4>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+            <div class="testimonial">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Lisa M.">
+                <p>"The cardio machines with interactive screens make my workouts fly by. I love that all equipment is regularly serviced and always in perfect working condition."</p>
+                <h4>Lisa M.</h4>
+                <div class="testimonial-rating">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn active" data-slide="0"></button>
+                <button class="slider-btn" data-slide="1"></button>
+                <button class="slider-btn" data-slide="2"></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Ready to Train With the Best?</h2>
+        <p>Join EliteFit today and experience world-class equipment in our premium facility. Our expert staff will help you get the most out of every machine.</p>
+        <a href="#" class="btn">Get Started</a>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>EliteFit</h3>
+                <p>Premium fitness facility with state-of-the-art equipment and expert trainers to help you achieve your fitness goals.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="project.html">Home</a></li>
+                    <li><a href="why us.html">Why Choose Us</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="free trial.html">Free Trial</a></li>
+                    <li><a href="plan.html">Membership Plans</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="about us.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <ul>
+                    <li>12-sarkhej-Ahmedabad</li>
+                    <li>Phone: +91 9898989989</li>
+                    <li>Email: info@elitefit.com</li>
+                    <li>Hours: 5am - 11pm Daily</li>
+                </ul>
+            </div>
+        </div>
+        <div class="social-icons">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.twitter.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <p class="copyright">© 2023 EliteFit Gym. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Equipment category filter
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryBtns = document.querySelectorAll('.category-btn');
+            const equipmentCards = document.querySelectorAll('.equipment-card');
+            
+            categoryBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryBtns.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.dataset.category;
+                    
+                    // Filter equipment cards
+                    equipmentCards.forEach(card => {
+                        if (category === 'all' || card.dataset.category === category) {
+                            card.style.display = 'block';
+                        } else {
+                            card.style.display = 'none';
+                        }
+                    });
+                });
+            });
+            
+            // Testimonial slider
+            const testimonials = document.querySelectorAll('.testimonial');
+            const sliderBtns = document.querySelectorAll('.slider-btn');
+            let currentSlide = 0;
+            
+            function showSlide(index) {
+                testimonials.forEach(testimonial => testimonial.classList.remove('active'));
+                sliderBtns.forEach(btn => btn.classList.remove('active'));
+                
+                testimonials[index].classList.add('active');
+                sliderBtns[index].classList.add('active');
+                currentSlide = index;
+            }
+            
+            sliderBtns.forEach((btn, index) => {
+                btn.addEventListener('click', () => showSlide(index));
+            });
+            
+            // Auto slide change
+            setInterval(() => {
+                let nextSlide = (currentSlide + 1) % testimonials.length;
+                showSlide(nextSlide);
+            }, 5000);
+            
+            // Smooth scroll for navigation
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

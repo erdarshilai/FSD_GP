@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EliteFit Gym - Terms & Conditions</title>
+    <link rel="stylesheet" href="terms and condition.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>EliteFit Gym</h1>
+            <p>Terms & Conditions</p>
+        </header>
+        
+        <section>
+            <p>Welcome to EliteFit Gym! These terms and conditions outline the rules and regulations for the use of our facilities and services.</p>
+            
+            <h2>1. Membership</h2>
+            <ul>
+                <li>Membership is <span class="highlight">non-transferable</span> and valid only for the registered member.</li>
+                <li>All members must be at least <span class="highlight">16 years of age</span> or have parental consent.</li>
+                <li>Membership fees are due on the <span class="highlight">1st of each month</span> and are non-refundable.</li>
+                <li>A <span class="highlight">30-day notice</span> is required for membership cancellation.</li>
+            </ul>
+            
+            <h2>2. Facility Use</h2>
+            <ul>
+                <li>Proper athletic attire must be worn at all times (no jeans, sandals, or open-toed shoes).</li>
+                <li>All equipment must be wiped down after use with provided sanitizing materials.</li>
+                <li>Re-rack weights and return all equipment to its proper place after use.</li>
+                <li>No <span class="highlight">food or glass containers</span> are allowed in workout areas.</li>
+            </ul>
+            
+            <h2>3. Health & Safety</h2>
+            <ul>
+                <li>Members use the facility at their <span class="highlight">own risk</span>.</li>
+                <li>Consult with a physician before beginning any exercise program.</li>
+                <li>Report any equipment malfunctions or facility hazards to staff immediately.</li>
+                <li>No <span class="highlight">spotting</span> is provided by staff - bring a workout partner if needed.</li>
+            </ul>
+            
+            <h2>4. Code of Conduct</h2>
+            <ul>
+                <li>Respect all members and staff - <span class="highlight">harassment will not be tolerated</span>.</li>
+                <li>No loud or offensive language.</li>
+                <li>Phone use should be limited to lobby areas.</li>
+                <li>EliteFit Gym reserves the right to <span class="highlight">revoke membership</span> without refund for violations.</li>
+            </ul>
+            
+            <h2>5. Personal Belongings</h2>
+            <ul>
+                <li>EliteFit Gym is <span class="highlight">not responsible</span> for lost or stolen items.</li>
+                <li>Lockers are available for daily use only - overnight storage is prohibited.</li>
+                <li>All lockers will be cleared out nightly.</li>
+            </ul>
+            
+            <h2>6. Privacy Policy</h2>
+            <p>We collect personal information for membership purposes only. Your information will never be sold to third parties. Photos or videos may be taken for promotional purposes - notify staff if you do not wish to be included.</p>
+        </section>
+        
+        <section class="accept-section">
+            <h2>Acceptance of Terms</h2>
+            <p>By checking the box below, you acknowledge that you have read, understood, and agree to be bound by these Terms and Conditions.</p>
+            
+            <div class="checkbox-container">
+                <input type="checkbox" id="accept-terms">
+                <label for="accept-terms">I accept the Terms and Conditions of EliteFit Gym</label>
+            </div>
+            
+            <button id="continue-btn" class="btn" disabled>Continue to Membership</button>
+        </section>
+        
+        <footer>
+            <p>© 2023 EliteFit Gym. All rights reserved.</p>
+            <p>Last updated: January 1, 2023</p>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const acceptCheckbox = document.getElementById('accept-terms');
+            const continueBtn = document.getElementById('continue-btn');
+            
+            acceptCheckbox.addEventListener('change', function() {
+                continueBtn.disabled = !this.checked;
+            });
+            
+            continueBtn.addEventListener('click', function() {
+                if (!acceptCheckbox.checked) return;
+                
+                // Animation effect
+                this.textContent = 'Processing...';
+                this.style.background = 'linear-gradient(45deg, var(--secondary), var(--primary))';
+                
+                setTimeout(() => {
+                    alert('Thank you for accepting our Terms and Conditions! Redirecting to membership registration...');
+                    // In a real implementation, you would redirect to the registration page
+                    // window.location.href = '/register';
+                }, 1000);
+            });
+            
+            // Add some visual interest to headings
+            const headings = document.querySelectorAll('h2');
+            headings.forEach((heading, index) => {
+                heading.addEventListener('mouseover', () => {
+                    const colors = ['var(--primary)', 'var(--secondary)', 'var(--accent)'];
+                    heading.style.color = colors[index % colors.length];
+                });
+                
+                heading.addEventListener('mouseout', () => {
+                    heading.style.color = 'var(--accent)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
